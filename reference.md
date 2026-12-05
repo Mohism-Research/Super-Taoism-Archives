@@ -37,7 +37,6 @@
 * Free Logo Design https://logotypemaker.com/
 * 字体竖排转换器工作台 https://www.qt86.com/tools/shupai.php
 * Watermark https://www.watermarquee.com/watermark
-
 * 图像　https://www.deviantart.com/
 * 类似于当年的opendevices网站 https://www.cncf.io/ 可惜opendevices后来被丫MS acquire
 * Github Octoverse 报告 https://octoverse.github.com/
@@ -127,6 +126,9 @@
 * 墨天轮 https://www.modb.pro/
 * 老是忘記這個論壇 https://www.v2ex.com/
 * 双飞八字 https://www.sf280.com/2022.php
+* 八字 https://www.masterseanchan.com/bazi-ten-god-direct-officer/
+* 八字 子平法与禄命古法对照 https://xungufa.com/
+* 八字  https://bazi.vesoapi.com/classics/
 * some board pdf farnell.com/datasheets
 * 96board  www.96boards.org
 * https://neverinstall.com/
@@ -296,6 +298,7 @@
 * 在线内容实时搜索 https://hn.algolia.com/
 
 * 八字 https://52zwbc.com/bazi/index.html
+* 八字 https://taoly.app/
 
 * 古籍在线 https://www.shidianguji.com/
 
@@ -366,6 +369,8 @@
 * 八字网站 https://asklingxi.com/zh-tw
 * 八字网站 ß∂∑™´®††¥¨¨ˆˆˆøøøπππππ¬˚˚∆∆˙˙©©ƒƒƒƒ∂åååΩ≈≈ç√∫˜˜˜˜µ≤≤≥≤≤≥≥≥≥https://www.deeporacle.ai/bazi/blog/branch-sanxing-chou-xu-wei
 * 八字网站 https://huaman.pub/
+* mermaid 画流程图 https://mermaid.js.org/syntax/classDiagram.html
+* 各种视频下载 https://github.com/yt-dlp/yt-dlp
 
 
 
@@ -435,6 +440,7 @@
 * https://oxalpha.io/
 * 免费获取很多token OmniRoute https://github.com/diegosouzapw/OmniRoute
 * IntelliJ-based IDE vs JetBrains 
+* 高效流程图 https://github.com/tt-a1i/archify
 
 
 
