@@ -126,6 +126,13 @@
 * 墨天轮 https://www.modb.pro/
 * 老是忘記這個論壇 https://www.v2ex.com/
 * 双飞八字 https://www.sf280.com/2022.php
+* 八字 https://time.actor/zh-CN/
+* 八字 https://baziflow.com/
+* 八字 https://www.destinysolver.com/
+* 八字 https://www.suanming.com.tw/
+* 八字 https://shuyuan.zhiming.life/
+* 八字 https://jiugongbagua.com/
+* 八字命例子 https://zenelementsoflife.com/bazi-eight-words-four-pillars-%E5%85%AB%E5%AD%97/
 * 八字 https://www.masterseanchan.com/bazi-ten-god-direct-officer/
 * 八字 子平法与禄命古法对照 https://xungufa.com/
 * 八字  https://bazi.vesoapi.com/classics/
@@ -371,6 +378,7 @@
 * 八字网站 https://huaman.pub/
 * mermaid 画流程图 https://mermaid.js.org/syntax/classDiagram.html
 * 各种视频下载 https://github.com/yt-dlp/yt-dlp
+* pdftomarkdown https://www.datalab.to/app/pipelines
 
 
 
