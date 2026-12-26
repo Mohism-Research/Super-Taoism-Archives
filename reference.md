@@ -449,6 +449,7 @@
 * 免费获取很多token OmniRoute https://github.com/diegosouzapw/OmniRoute
 * IntelliJ-based IDE vs JetBrains 
 * 高效流程图 https://github.com/tt-a1i/archify
+* skill https://skillry.dev/pricing
 
 
 
